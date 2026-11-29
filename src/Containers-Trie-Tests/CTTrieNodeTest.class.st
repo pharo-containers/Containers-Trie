@@ -1,6 +1,6 @@
 Class {
 	#name : 'CTTrieNodeTest',
-	#superclass : 'AbstractCTTrieTest',
+	#superclass : 'CTAbstractTrieTest',
 	#category : 'Containers-Trie-Tests',
 	#package : 'Containers-Trie-Tests'
 }
