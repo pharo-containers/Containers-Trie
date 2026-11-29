@@ -1,5 +1,5 @@
 Class {
-	#name : 'AbstractCTTrieTest',
+	#name : 'CTAbstractTrieTest',
 	#superclass : 'TestCase',
 	#instVars : [
 		'trie'
@@ -9,19 +9,19 @@ Class {
 }
 
 { #category : 'utils' }
-AbstractCTTrieTest >> classUnderTest [
+CTAbstractTrieTest >> classUnderTest [
 	
 	^ CTTrie
 ]
 
 { #category : 'utils' }
-AbstractCTTrieTest >> newInstance [
+CTAbstractTrieTest >> newInstance [
 	
 	^ self classUnderTest new
 ]
 
 { #category : 'running' }
-AbstractCTTrieTest >> setUp [
+CTAbstractTrieTest >> setUp [
 	"example taken from  <http://en.wikipedia.org/wiki/Trie>"
 
 	super setUp.
